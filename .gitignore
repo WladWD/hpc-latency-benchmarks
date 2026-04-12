@@ -1,0 +1,13 @@
+build/
+*.o
+*.a
+*.dylib
+*.so
+*.exe
+*.out
+.DS_Store
+.vscode/
+.idea/
+*.json
+*.csv
+
